@@ -1,0 +1,5 @@
+# Third-party sources fetched for benchmarking (NVIDIA/cuQuantum @ v24.08.0, benchmarks
+# package version 0.3.2, installed with `pip install -e ./cuQuantum/benchmarks`).
+# Never commit vendored sources -- see ../NOTES_benchmarks.md for the exact recipe.
+*
+!.gitignore

@@ -1,0 +1,6 @@
+src/bluesv/cpu/_native*.so
+benchmarks/spike_cpu_avx512/spike*.so
+build/
+dist/
+*.egg-info/
+__pycache__/

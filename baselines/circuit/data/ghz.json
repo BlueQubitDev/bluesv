@@ -1,0 +1,42 @@
+{
+  "20": {
+    "98819fd2cc511f28849f00add50a88afd39082e08f08e17e296ce61c351992fe": {
+      "cpu_time": 0.005572487399695092,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.36,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2611.27,
+      "gpu_time": 0.005580947256088256,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "frontend": {
+        "name": "cirq",
+        "version": "1.4.1"
+      },
+      "backend": {
+        "name": "qsim-cusv",
+        "version": "0.15.0",
+        "ngpus": 1,
+        "ncputhreads": 1,
+        "nshots": 1024,
+        "nfused": 2,
+        "precision": "single",
+        "with_mpi": false
+      },
+      "glue_layer": {
+        "name": null,
+        "version": null
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    }
+  }
+}

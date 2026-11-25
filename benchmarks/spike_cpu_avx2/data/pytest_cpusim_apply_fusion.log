@@ -1,0 +1,10 @@
+engine.NATIVE = bluesv AVX2+FMA CPU kernels (k <= 4 apply_matrix / apply_run, in place)
+...............................................sssssssssssssssssssssssssssssssssssssssssssssssss [ 13%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 27%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 41%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 54%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 68%]
+s............................................................................................... [ 82%]
+................................................................................................ [ 96%]
+............................                                                                     [100%]
+266 passed, 435 skipped in 3.02s

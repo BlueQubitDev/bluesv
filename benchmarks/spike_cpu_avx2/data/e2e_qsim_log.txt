@@ -1,0 +1,145 @@
+[qsim_avx512_f4] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx512 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx512.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx512_f4] warm-up n=16 d=20: 0.014 s
+[qsim_avx512_f4] n=24 d=20 thr=20 rep0: 0.228 s
+[qsim_avx512_f4] n=24 d=20 thr=20 rep1: 0.232 s
+[qsim_avx512_f4] n=24 d=20 thr=20 rep2: 0.227 s
+[qsim_avx512_f4] n=24 d=20: 710 ops, translate 0.007784846000049583, median 0.228 s, min 0.227 s, norm 0.996547
+[qsim_avx512_f2] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx512 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx512.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx512_f2] warm-up n=16 d=20: 0.010 s
+[qsim_avx512_f2] n=24 d=20 thr=20 rep0: 0.318 s
+[qsim_avx512_f2] n=24 d=20 thr=20 rep1: 0.403 s
+[qsim_avx512_f2] n=24 d=20 thr=20 rep2: 0.319 s
+[qsim_avx512_f2] n=24 d=20: 710 ops, translate 0.007688923000159775, median 0.319 s, min 0.318 s, norm 0.996547
+[qsim_avx2_f4] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx2 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx2.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx2_f4] warm-up n=16 d=20: 0.018 s
+[qsim_avx2_f4] n=24 d=20 thr=20 rep0: 0.321 s
+[qsim_avx2_f4] n=24 d=20 thr=20 rep1: 0.319 s
+[qsim_avx2_f4] n=24 d=20 thr=20 rep2: 0.317 s
+[qsim_avx2_f4] n=24 d=20: 710 ops, translate 0.007710020000104123, median 0.319 s, min 0.317 s, norm 0.996547
+[qsim_avx2_f2] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx2 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx2.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx2_f2] warm-up n=16 d=20: 0.010 s
+[qsim_avx2_f2] n=24 d=20 thr=20 rep0: 0.325 s
+[qsim_avx2_f2] n=24 d=20 thr=20 rep1: 0.391 s
+[qsim_avx2_f2] n=24 d=20 thr=20 rep2: 0.364 s
+[qsim_avx2_f2] n=24 d=20: 710 ops, translate 0.007633716999862372, median 0.364 s, min 0.325 s, norm 0.996547
+[avx512] n=24 d=20 complex64 thr=20 rep0: total 0.176 s (init 0.034, apply 0.141)
+[avx512] n=24 d=20 complex64 thr=20 rep1: total 0.158 s (init 0.019, apply 0.139)
+[avx512] n=24 d=20 complex64 thr=20 rep2: total 0.166 s (init 0.020, apply 0.147)
+[avx512] n=24 d=20 complex64: raw ops 710 -> 61 fused (39 low/blocked <16, 22 full passes) kinds={'high_k2': 1, 'high_k3': 1, 'high_k4': 20, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 0.166 s, norm 0.996437
+[avx2] n=24 d=20 complex64 thr=20 rep0: total 0.322 s (init 0.035, apply 0.287)
+[avx2] n=24 d=20 complex64 thr=20 rep1: total 0.297 s (init 0.020, apply 0.277)
+[avx2] n=24 d=20 complex64 thr=20 rep2: total 0.292 s (init 0.017, apply 0.275)
+[avx2] n=24 d=20 complex64: raw ops 710 -> 61 fused (39 low/blocked <16, 22 full passes) kinds={'high_k2': 1, 'high_k3': 1, 'high_k4': 20, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 0.297 s, norm 0.996437
+[avx2hb4] n=24 d=20 complex64 thr=20 rep0: total 0.253 s (init 0.034, apply 0.219)
+[avx2hb4] n=24 d=20 complex64 thr=20 rep1: total 0.239 s (init 0.017, apply 0.222)
+[avx2hb4] n=24 d=20 complex64 thr=20 rep2: total 0.243 s (init 0.018, apply 0.226)
+[avx2hb4] n=24 d=20 complex64: raw ops 710 -> 61 fused (39 low/blocked <16, 22 full passes) kinds={'high_k2': 1, 'high_k3': 1, 'high_k4': 20, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 0.243 s, norm 0.996437
+[qsim_avx512_f4] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx512 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx512.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx512_f4] warm-up n=16 d=20: 0.015 s
+[qsim_avx512_f4] n=28 d=20 thr=20 rep0: 4.848 s
+[qsim_avx512_f4] n=28 d=20 thr=20 rep1: 4.757 s
+[qsim_avx512_f4] n=28 d=20 thr=20 rep2: 4.938 s
+[qsim_avx512_f4] n=28 d=20: 830 ops, translate 0.009322740000015983, median 4.848 s, min 4.757 s, norm 0.997255
+[qsim_avx512_f2] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx512 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx512.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx512_f2] warm-up n=16 d=20: 0.011 s
+[qsim_avx512_f2] n=28 d=20 thr=20 rep0: 11.761 s
+[qsim_avx512_f2] n=28 d=20 thr=20 rep1: 11.603 s
+[qsim_avx512_f2] n=28 d=20 thr=20 rep2: 11.431 s
+[qsim_avx512_f2] n=28 d=20: 830 ops, translate 0.009211317999870516, median 11.603 s, min 11.431 s, norm 0.997255
+[qsim_avx2_f4] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx2 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx2.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx2_f4] warm-up n=16 d=20: 0.019 s
+[qsim_avx2_f4] n=28 d=20 thr=20 rep0: 6.017 s
+[qsim_avx2_f4] n=28 d=20 thr=20 rep1: 6.012 s
+[qsim_avx2_f4] n=28 d=20 thr=20 rep2: 5.925 s
+[qsim_avx2_f4] n=28 d=20: 830 ops, translate 0.009114038000006985, median 6.012 s, min 5.925 s, norm 0.997255
+[qsim_avx2_f2] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx2 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx2.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx2_f2] warm-up n=16 d=20: 0.011 s
+[qsim_avx2_f2] n=28 d=20 thr=20 rep0: 11.714 s
+[qsim_avx2_f2] n=28 d=20 thr=20 rep1: 11.664 s
+[qsim_avx2_f2] n=28 d=20 thr=20 rep2: 11.876 s
+[qsim_avx2_f2] n=28 d=20: 830 ops, translate 0.009349868999834143, median 11.714 s, min 11.664 s, norm 0.997255
+[avx512] n=28 d=20 complex64 thr=20 rep0: total 3.448 s (init 0.536, apply 2.912)
+[avx512] n=28 d=20 complex64 thr=20 rep1: total 3.219 s (init 0.333, apply 2.885)
+[avx512] n=28 d=20 complex64 thr=20 rep2: total 3.008 s (init 0.340, apply 2.668)
+[avx512] n=28 d=20 complex64: raw ops 830 -> 72 fused (39 low/blocked <16, 33 full passes) kinds={'high_k2': 2, 'high_k3': 1, 'high_k4': 30, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 3.219 s, norm 0.997018
+[avx2] n=28 d=20 complex64 thr=20 rep0: total 6.386 s (init 0.542, apply 5.844)
+[avx2] n=28 d=20 complex64 thr=20 rep1: total 6.085 s (init 0.321, apply 5.764)
+[avx2] n=28 d=20 complex64 thr=20 rep2: total 6.150 s (init 0.331, apply 5.819)
+[avx2] n=28 d=20 complex64: raw ops 830 -> 72 fused (39 low/blocked <16, 33 full passes) kinds={'high_k2': 2, 'high_k3': 1, 'high_k4': 30, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 6.150 s, norm 0.997018
+[avx2hb4] n=28 d=20 complex64 thr=20 rep0: total 5.145 s (init 0.535, apply 4.610)
+[avx2hb4] n=28 d=20 complex64 thr=20 rep1: total 4.827 s (init 0.322, apply 4.505)
+[avx2hb4] n=28 d=20 complex64 thr=20 rep2: total 4.728 s (init 0.335, apply 4.394)
+[avx2hb4] n=28 d=20 complex64: raw ops 830 -> 72 fused (39 low/blocked <16, 33 full passes) kinds={'high_k2': 2, 'high_k3': 1, 'high_k4': 30, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 4.827 s, norm 0.997018
+[qsim_avx512_f4] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx512 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx512.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx512_f4] warm-up n=16 d=10: 0.008 s
+[qsim_avx512_f4] n=30 d=10 thr=20 rep0: 10.865 s
+[qsim_avx512_f4] n=30 d=10 thr=20 rep1: 10.887 s
+[qsim_avx512_f4] n=30 d=10 thr=20 rep2: 10.987 s
+[qsim_avx512_f4] n=30 d=10: 445 ops, translate 0.005092747999924541, median 10.887 s, min 10.865 s, norm 0.997072
+[qsim_avx512_f2] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx512 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx512.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx512_f2] warm-up n=16 d=10: 0.006 s
+[qsim_avx512_f2] n=30 d=10 thr=20 rep0: 24.479 s
+[qsim_avx512_f2] n=30 d=10 thr=20 rep1: 24.470 s
+[qsim_avx512_f2] n=30 d=10 thr=20 rep2: 24.563 s
+[qsim_avx512_f2] n=30 d=10: 445 ops, translate 0.005002950000061901, median 24.479 s, min 24.470 s, norm 0.997072
+[qsim_avx2_f4] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx2 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx2.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx2_f4] warm-up n=16 d=10: 0.010 s
+[qsim_avx2_f4] n=30 d=10 thr=20 rep0: 13.140 s
+[qsim_avx2_f4] n=30 d=10 thr=20 rep1: 13.376 s
+[qsim_avx2_f4] n=30 d=10 thr=20 rep2: 13.225 s
+[qsim_avx2_f4] n=30 d=10: 445 ops, translate 0.005033696000054988, median 13.225 s, min 13.140 s, norm 0.997072
+[qsim_avx2_f2] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx2 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx2.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx2_f2] warm-up n=16 d=10: 0.006 s
+[qsim_avx2_f2] n=30 d=10 thr=20 rep0: 25.216 s
+[qsim_avx2_f2] n=30 d=10 thr=20 rep1: 25.515 s
+[qsim_avx2_f2] n=30 d=10 thr=20 rep2: 25.036 s
+[qsim_avx2_f2] n=30 d=10: 445 ops, translate 0.004777270999966277, median 25.216 s, min 25.036 s, norm 0.997072
+[avx512] n=30 d=10 complex64 thr=20 rep0: total 8.568 s (init 2.138, apply 6.430)
+[avx512] n=30 d=10 complex64 thr=20 rep1: total 7.735 s (init 1.371, apply 6.364)
+[avx512] n=30 d=10 complex64 thr=20 rep2: total 7.760 s (init 1.309, apply 6.451)
+[avx512] n=30 d=10 complex64: raw ops 445 -> 42 fused (21 low/blocked <16, 21 full passes) kinds={'high_k2': 3, 'high_k3': 1, 'high_k4': 17, 'low_k2': 3, 'low_k4': 18} median total 7.760 s, norm 0.995782
+[avx2] n=30 d=10 complex64 thr=20 rep0: total 15.457 s (init 2.159, apply 13.298)
+[avx2] n=30 d=10 complex64 thr=20 rep1: total 14.437 s (init 1.316, apply 13.122)
+[avx2] n=30 d=10 complex64 thr=20 rep2: total 14.342 s (init 1.308, apply 13.033)
+[avx2] n=30 d=10 complex64: raw ops 445 -> 42 fused (21 low/blocked <16, 21 full passes) kinds={'high_k2': 3, 'high_k3': 1, 'high_k4': 17, 'low_k2': 3, 'low_k4': 18} median total 14.437 s, norm 0.995782
+[avx2hb4] n=30 d=10 complex64 thr=20 rep0: total 12.662 s (init 2.172, apply 10.490)
+[avx2hb4] n=30 d=10 complex64 thr=20 rep1: total 11.677 s (init 1.367, apply 10.310)
+[avx2hb4] n=30 d=10 complex64 thr=20 rep2: total 11.991 s (init 1.387, apply 10.604)
+[avx2hb4] n=30 d=10 complex64: raw ops 445 -> 42 fused (21 low/blocked <16, 21 full passes) kinds={'high_k2': 3, 'high_k3': 1, 'high_k4': 17, 'low_k2': 3, 'low_k4': 18} median total 11.991 s, norm 0.995782
+[qsim_avx512_f4] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx512 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx512.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx512_f4] warm-up n=16 d=20: 0.015 s
+[qsim_avx512_f4] n=26 d=20 thr=20 rep0: 1.114 s
+[qsim_avx512_f4] n=26 d=20 thr=20 rep1: 1.082 s
+[qsim_avx512_f4] n=26 d=20 thr=20 rep2: 1.089 s
+[qsim_avx512_f4] n=26 d=20: 770 ops, translate 0.008474559999967823, median 1.089 s, min 1.082 s, norm 0.997458
+[qsim_avx512_f2] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx512 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx512.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx512_f2] warm-up n=16 d=20: 0.010 s
+[qsim_avx512_f2] n=26 d=20 thr=20 rep0: 2.418 s
+[qsim_avx512_f2] n=26 d=20 thr=20 rep1: 2.532 s
+[qsim_avx512_f2] n=26 d=20 thr=20 rep2: 2.593 s
+[qsim_avx512_f2] n=26 d=20: 770 ops, translate 0.008336773999872094, median 2.532 s, min 2.418 s, norm 0.997458
+[qsim_avx2_f4] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx2 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx2.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx2_f4] warm-up n=16 d=20: 0.018 s
+[qsim_avx2_f4] n=26 d=20 thr=20 rep0: 1.430 s
+[qsim_avx2_f4] n=26 d=20 thr=20 rep1: 1.460 s
+[qsim_avx2_f4] n=26 d=20 thr=20 rep2: 1.372 s
+[qsim_avx2_f4] n=26 d=20: 770 ops, translate 0.008438479000005827, median 1.430 s, min 1.372 s, norm 0.997458
+[qsim_avx2_f2] qsimcirq 0.17.0 kernel qsimcirq.qsim_avx2 (/path/to/venv/lib/python3.11/site-packages/qsimcirq/qsim_avx2.cpython-311-x86_64-linux-gnu.so)
+[qsim_avx2_f2] warm-up n=16 d=20: 0.010 s
+[qsim_avx2_f2] n=26 d=20 thr=20 rep0: 2.465 s
+[qsim_avx2_f2] n=26 d=20 thr=20 rep1: 2.453 s
+[qsim_avx2_f2] n=26 d=20 thr=20 rep2: 2.612 s
+[qsim_avx2_f2] n=26 d=20: 770 ops, translate 0.008533250000027692, median 2.465 s, min 2.453 s, norm 0.997458
+[avx512] n=26 d=20 complex64 thr=20 rep0: total 0.722 s (init 0.133, apply 0.589)
+[avx512] n=26 d=20 complex64 thr=20 rep1: total 0.674 s (init 0.079, apply 0.596)
+[avx512] n=26 d=20 complex64 thr=20 rep2: total 0.692 s (init 0.080, apply 0.612)
+[avx512] n=26 d=20 complex64: raw ops 770 -> 66 fused (39 low/blocked <16, 27 full passes) kinds={'high_k2': 2, 'high_k4': 25, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 0.692 s, norm 0.997647
+[avx2] n=26 d=20 complex64 thr=20 rep0: total 1.401 s (init 0.134, apply 1.267)
+[avx2] n=26 d=20 complex64 thr=20 rep1: total 1.325 s (init 0.085, apply 1.240)
+[avx2] n=26 d=20 complex64 thr=20 rep2: total 1.331 s (init 0.083, apply 1.248)
+[avx2] n=26 d=20 complex64: raw ops 770 -> 66 fused (39 low/blocked <16, 27 full passes) kinds={'high_k2': 2, 'high_k4': 25, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 1.331 s, norm 0.997647
+[avx2hb4] n=26 d=20 complex64 thr=20 rep0: total 1.178 s (init 0.138, apply 1.040)
+[avx2hb4] n=26 d=20 complex64 thr=20 rep1: total 1.052 s (init 0.083, apply 0.969)
+[avx2hb4] n=26 d=20 complex64 thr=20 rep2: total 1.034 s (init 0.083, apply 0.951)
+[avx2hb4] n=26 d=20 complex64: raw ops 770 -> 66 fused (39 low/blocked <16, 27 full passes) kinds={'high_k2': 2, 'high_k4': 25, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 1.052 s, norm 0.997647
+QSIM_CMP_DONE

@@ -1,0 +1,108 @@
+name: bluesv CPU wheel
+
+# Builds the bluesv CPU wheel (bluesv), checks it, and uploads it as
+# a workflow artifact.  Checks, in order:
+#   1. src/bluesv/tools/check_isa_leak.py: no AVX-512 instruction outside
+#      functions whose name contains "avx512" (static, on the wheel's .so);
+#   2. src/bluesv/tools/smoke_cpu.py from a clean venv: `import bluesv.cpu` must
+#      pick the instance this CPU's probes call for, and one apply_matrix per
+#      dtype must match bluesv.ref;
+#   3. the CPU unit tests under src/bluesv/tests (the GPU legs skip themselves).
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+    paths:
+      - '**'
+      - '.github/workflows/bluesv-cpu-wheel.yml'
+  pull_request:
+    paths:
+      - '**'
+      - '.github/workflows/bluesv-cpu-wheel.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: "${{ github.workflow }}-${{ github.ref }}"
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+    working-directory: .
+
+jobs:
+  cpu-wheel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Toolchain
+        # ubuntu-latest ships g++ and binutils (objdump is the checker's
+        # preferred backend); scikit-build-core fetches cmake, ninja and
+        # pybind11 into the isolated build env per pyproject.toml.
+        run: |
+          g++ --version | head -1
+          objdump --version | head -1
+          python -m pip install --upgrade pip
+          python --version
+
+      - name: Build the wheel
+        # Same Release flags as a stock `pip wheel .`; only the post-link
+        # strip is neutralised (pybind11_add_module runs ${CMAKE_STRIP} on the
+        # module, and scikit-build-core installs with --strip) so .symtab
+        # survives and check_isa_leak.py can attribute instructions to
+        # functions.  strip never changes .text, so the code is the shipped code.
+        run: |
+          python -m pip wheel . --no-deps -w dist \
+            -C cmake.define.CMAKE_STRIP=/bin/true \
+            -C install.strip=false
+          ls -la dist/
+
+      - name: 1. No AVX-512 instruction outside the AVX-512 instance
+        run: |
+          python src/bluesv/tools/check_isa_leak.py dist/bluesv-*.whl --max 40
+          python src/bluesv/tools/check_isa_leak.py dist/bluesv-*.whl --json > dist/check_isa_leak.json
+
+      - name: 2. Import and run from a clean venv
+        # Run from $RUNNER_TEMP so `import bluesv` cannot fall back on the
+        # source checkout: what is exercised is the installed wheel.
+        run: |
+          python -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet dist/bluesv-*.whl
+          cd "$RUNNER_TEMP"
+          "$RUNNER_TEMP/venv/bin/python" -m bluesv.tools.smoke_cpu \
+            --from "$RUNNER_TEMP/venv"
+
+      - name: 3. CPU unit tests
+        # The whole suite: the cuStateVec / bluesv.gpu legs skip without
+        # CuPy, cirq-core covers test_cpusim, and the rest is the CPU
+        # differential suite plus the two-instance layout tests.  The tests
+        # import bluesv from the checkout, so the wheel's extension is copied
+        # in where src/bluesv/cpu/native/build.sh would put it
+        # (src/bluesv/cpu/_native*.so is git-ignored).
+        run: |
+          python -m pip install --quiet numpy pytest cirq-core
+          python -m zipfile -e dist/bluesv-*.whl "$RUNNER_TEMP/whl"
+          cp "$RUNNER_TEMP"/whl/bluesv/cpu/_native*.so src/bluesv/cpu/
+          python -m pytest src/bluesv/tests -q -p no:cacheprovider -rs --durations=10
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bluesv-cpu-wheel
+          path: |
+            dist/*.whl
+            dist/check_isa_leak.json
+          if-no-files-found: ignore

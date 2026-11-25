@@ -1,0 +1,2 @@
+# benchmark console logs are scratch; the JSON records in */data/ are the results
+*.log

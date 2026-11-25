@@ -1,0 +1,45 @@
+[avx512] n=24 d=20 complex64 thr=20 rep0: total 0.183 s (init 0.028, apply 0.155)
+[avx512] n=24 d=20 complex64 thr=20 rep1: total 0.153 s (init 0.016, apply 0.137)
+[avx512] n=24 d=20 complex64 thr=20 rep2: total 0.151 s (init 0.017, apply 0.134)
+[avx512] n=24 d=20 complex64: raw ops 710 -> 61 fused (39 low/blocked <16, 22 full passes) kinds={'high_k2': 1, 'high_k3': 1, 'high_k4': 20, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 0.153 s, norm 0.996437
+[avx2] n=24 d=20 complex64 thr=20 rep0: total 0.321 s (init 0.028, apply 0.293)
+[avx2] n=24 d=20 complex64 thr=20 rep1: total 0.298 s (init 0.015, apply 0.283)
+[avx2] n=24 d=20 complex64 thr=20 rep2: total 0.285 s (init 0.015, apply 0.270)
+[avx2] n=24 d=20 complex64: raw ops 710 -> 61 fused (39 low/blocked <16, 22 full passes) kinds={'high_k2': 1, 'high_k3': 1, 'high_k4': 20, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 0.298 s, norm 0.996437
+[avx2hb4] n=24 d=20 complex64 thr=20 rep0: total 0.250 s (init 0.028, apply 0.222)
+[avx2hb4] n=24 d=20 complex64 thr=20 rep1: total 0.224 s (init 0.017, apply 0.207)
+[avx2hb4] n=24 d=20 complex64 thr=20 rep2: total 0.232 s (init 0.015, apply 0.217)
+[avx2hb4] n=24 d=20 complex64: raw ops 710 -> 61 fused (39 low/blocked <16, 22 full passes) kinds={'high_k2': 1, 'high_k3': 1, 'high_k4': 20, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 0.232 s, norm 0.996437
+[avx512] n=28 d=20 complex64 thr=20 rep0: total 2.961 s (init 0.426, apply 2.535)
+[avx512] n=28 d=20 complex64 thr=20 rep1: total 2.741 s (init 0.245, apply 2.496)
+[avx512] n=28 d=20 complex64 thr=20 rep2: total 2.750 s (init 0.241, apply 2.510)
+[avx512] n=28 d=20 complex64: raw ops 830 -> 72 fused (39 low/blocked <16, 33 full passes) kinds={'high_k2': 2, 'high_k3': 1, 'high_k4': 30, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 2.750 s, norm 0.997018
+[avx2] n=28 d=20 complex64 thr=20 rep0: total 6.053 s (init 0.428, apply 5.625)
+[avx2] n=28 d=20 complex64 thr=20 rep1: total 5.872 s (init 0.241, apply 5.631)
+[avx2] n=28 d=20 complex64 thr=20 rep2: total 5.778 s (init 0.233, apply 5.546)
+[avx2] n=28 d=20 complex64: raw ops 830 -> 72 fused (39 low/blocked <16, 33 full passes) kinds={'high_k2': 2, 'high_k3': 1, 'high_k4': 30, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 5.872 s, norm 0.997018
+[avx2hb4] n=28 d=20 complex64 thr=20 rep0: total 4.583 s (init 0.418, apply 4.165)
+[avx2hb4] n=28 d=20 complex64 thr=20 rep1: total 4.521 s (init 0.236, apply 4.285)
+[avx2hb4] n=28 d=20 complex64 thr=20 rep2: total 4.365 s (init 0.244, apply 4.121)
+[avx2hb4] n=28 d=20 complex64: raw ops 830 -> 72 fused (39 low/blocked <16, 33 full passes) kinds={'high_k2': 2, 'high_k3': 1, 'high_k4': 30, 'low_k2': 3, 'low_k3': 1, 'low_k4': 35} median total 4.521 s, norm 0.997018
+[avx512] n=30 d=10 complex64 thr=20 rep0: total 7.672 s (init 1.694, apply 5.978)
+[avx512] n=30 d=10 complex64 thr=20 rep1: total 6.794 s (init 0.967, apply 5.828)
+[avx512] n=30 d=10 complex64 thr=20 rep2: total 6.921 s (init 0.950, apply 5.971)
+[avx512] n=30 d=10 complex64: raw ops 445 -> 42 fused (21 low/blocked <16, 21 full passes) kinds={'high_k2': 3, 'high_k3': 1, 'high_k4': 17, 'low_k2': 3, 'low_k4': 18} median total 6.921 s, norm 0.995782
+[avx2] n=30 d=10 complex64 thr=20 rep0: total 14.567 s (init 1.693, apply 12.874)
+[avx2] n=30 d=10 complex64 thr=20 rep1: total 13.844 s (init 0.948, apply 12.895)
+[avx2] n=30 d=10 complex64 thr=20 rep2: total 13.899 s (init 0.970, apply 12.929)
+[avx2] n=30 d=10 complex64: raw ops 445 -> 42 fused (21 low/blocked <16, 21 full passes) kinds={'high_k2': 3, 'high_k3': 1, 'high_k4': 17, 'low_k2': 3, 'low_k4': 18} median total 13.899 s, norm 0.995782
+[avx2hb4] n=30 d=10 complex64 thr=20 rep0: total 11.790 s (init 1.724, apply 10.066)
+[avx2hb4] n=30 d=10 complex64 thr=20 rep1: total 10.915 s (init 0.944, apply 9.971)
+[avx2hb4] n=30 d=10 complex64 thr=20 rep2: total 10.873 s (init 0.997, apply 9.876)
+[avx2hb4] n=30 d=10 complex64: raw ops 445 -> 42 fused (21 low/blocked <16, 21 full passes) kinds={'high_k2': 3, 'high_k3': 1, 'high_k4': 17, 'low_k2': 3, 'low_k4': 18} median total 10.915 s, norm 0.995782
+[avx512] n=28 d=20 complex128 thr=20 rep0: total 6.031 s (init 0.685, apply 5.346)
+[avx512] n=28 d=20 complex128 thr=20 rep1: total 5.875 s (init 0.523, apply 5.352)
+[avx512] n=28 d=20 complex128: raw ops 830 -> 72 fused (34 low/blocked <15, 38 full passes) kinds={'high_k2': 2, 'high_k3': 1, 'high_k4': 35, 'low_k2': 3, 'low_k3': 1, 'low_k4': 30} median total 5.953 s, norm 1.000000
+[avx2] n=28 d=20 complex128 thr=20 rep0: total 12.410 s (init 0.703, apply 11.707)
+[avx2] n=28 d=20 complex128 thr=20 rep1: total 12.008 s (init 0.493, apply 11.514)
+[avx2] n=28 d=20 complex128: raw ops 830 -> 72 fused (34 low/blocked <15, 38 full passes) kinds={'high_k2': 2, 'high_k3': 1, 'high_k4': 35, 'low_k2': 3, 'low_k3': 1, 'low_k4': 30} median total 12.209 s, norm 1.000000
+[avx2hb4] n=28 d=20 complex128 thr=20 rep0: total 9.497 s (init 0.675, apply 8.822)
+[avx2hb4] n=28 d=20 complex128 thr=20 rep1: total 9.135 s (init 0.458, apply 8.677)
+[avx2hb4] n=28 d=20 complex128: raw ops 830 -> 72 fused (34 low/blocked <15, 38 full passes) kinds={'high_k2': 2, 'high_k3': 1, 'high_k4': 35, 'low_k2': 3, 'low_k3': 1, 'low_k4': 30} median total 9.316 s, norm 1.000000

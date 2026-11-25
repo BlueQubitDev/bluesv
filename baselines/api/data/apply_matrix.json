@@ -1,0 +1,845 @@
+{
+  "30": {
+    "99ba399dce336a994073db51d6958f7b04730feb910e9ddc562acbd48d45cda2": {
+      "cpu_time": 8.449799975096538e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.18,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2601.52,
+      "gpu_time": 0.010606080055236815,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "0767f4ff50d4a260996bc7fa88150828f3bf9402cb37c7019ebeee44ffec046d": {
+      "cpu_time": 8.996799988381098e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.97,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2596.01,
+      "gpu_time": 0.010846003246307374,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "3a6d2ebea699e8542a200b062055c16137c25d4a9c4ebd9420f648f011797ece": {
+      "cpu_time": 8.18250000520493e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.17,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2538.34,
+      "gpu_time": 0.010732032012939452,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "ca00811395a11477ba3b023879346596a941b7fef2caef79f13c1c3ba85c4ed9": {
+      "cpu_time": 1.0578800038274494e-05,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.19,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2663.59,
+      "gpu_time": 0.010676633644104004,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "f63233149ee132155b265de7833642048925b5fbbc4ed3da019ee9c30781adf2": {
+      "cpu_time": 2.8722899969579885e-05,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.57,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2677.34,
+      "gpu_time": 0.023850188827514652,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "25af2946c681b9e7f20c2da77fd54970927a12d042460742d160a6734e30a43d": {
+      "cpu_time": 8.721300036995672e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.2,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2549.06,
+      "gpu_time": 0.021408563041687013,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "double",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "8ac9bc581a04791705b8cbcce259c5598336ef49bcc5dd8307981d73b39a58ce": {
+      "cpu_time": 9.221300001627241e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.27,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2634.72,
+      "gpu_time": 0.021207961463928223,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "double",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "3a395cfef81ee94b62d5a86e2bc3db776e07bd38542bb1cbbab4064703a19fdb": {
+      "cpu_time": 9.200400018016808e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.23,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2531.33,
+      "gpu_time": 0.021312819290161135,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "double",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "0653fdae026d1e1ad21b1206e59cb0ec23befbc4281cf9bcca799111959dd346": {
+      "cpu_time": 1.3595400014310144e-05,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.22,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2600.8,
+      "gpu_time": 0.023276544189453127,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "double",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "81cb11d34fecb6d95ab293cb6fb548f5c18bc9c1b6d5acff5d0c9d9f273686e4": {
+      "cpu_time": 2.446890002829605e-05,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.38,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2584.27,
+      "gpu_time": 0.022553906822204588,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "double",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "f9393821912b18ecc2a17cc446b4a1cedc6a567f435f14b6f7b0d73155c8330a": {
+      "cpu_time": 7.261599989760725e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.2,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2621.48,
+      "gpu_time": 0.010599424076080322,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": true,
+        "targets": [
+          0
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "6d10afe7fe0f14c0b54cf7380dbe32afd3bee78360638479ee1067e0369500cb": {
+      "cpu_time": 7.356799937952019e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.42,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2591.42,
+      "gpu_time": 0.010835968017578124,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": true,
+        "targets": [
+          0,
+          1
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "4ed4d9663d37f732a77e137e27cc7d8954398556b3899f741895cc385eca3aaf": {
+      "cpu_time": 8.196299995688605e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.16,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2602.92,
+      "gpu_time": 0.021399756622314456,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "double",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": true,
+        "targets": [
+          0
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "79d68c91ec99930b50dbfdc4be2dc64f6a4dc42136ed3d129842e3cd570e2c78": {
+      "cpu_time": 8.537000007891038e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.21,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2609.98,
+      "gpu_time": 0.021210624313354492,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "double",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": true,
+        "targets": [
+          0,
+          1
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "141a0bf19bb25cdc8245c43911db78ea012f4f64f4f6ab05cf29f4aa9bcf4983": {
+      "cpu_time": 8.038899841267266e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.21,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2591.65,
+      "gpu_time": 0.010815590381622315,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "device",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "a8fd7ebe44943d91ba3fffa423f930f84386794b1c9d8cc78b912391317ece9c": {
+      "cpu_time": 8.632300023236894e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.2,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2592.41,
+      "gpu_time": 0.01084712953567505,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "column",
+        "adjoint": true,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "68a3e035ac8f1102eb72a41f94b32b2af048f0de63a88ed8e84c89b0a52a0527": {
+      "cpu_time": 1.4513299902318977e-05,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.43,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2770.67,
+      "gpu_time": 0.01850142726898193,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "60a30c54aeff25f070ae36365dd8a09f6ee5649c412f2dc48a6df683ce5e38da": {
+      "cpu_time": 1.5051100081109326e-05,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.34,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2546.01,
+      "gpu_time": 0.02207078380584717,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "double",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "641957e4a733ced3da201866bca25c45d52643cf53d0c3e8b8a3ef7f8e2cb641": {
+      "cpu_time": 0.02019819539987111,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.33,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2588.89,
+      "gpu_time": 0.06028810272216797,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "b02b28016a690106ee8c8bec15170af0f70de622baa577a874dd43dbe1cad8bb": {
+      "cpu_time": 0.032764248400008,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.33,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2608.82,
+      "gpu_time": 0.09780295791625976,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "double",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "controls": []
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "106e97b41010c0b8943b79271d2ee6ca1d6c10053662d8690badfaf7ba5eb6f4": {
+      "cpu_time": 7.2747999638522746e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.32,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2598.18,
+      "gpu_time": 0.008140902519226074,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1
+        ],
+        "controls": [
+          2
+        ]
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    },
+    "068b6ef8e1e0ad5d35494b70735b7bbfbce53d99d7f892dec350c1975833ca39": {
+      "cpu_time": 7.567299826405361e-06,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.27,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2547.43,
+      "gpu_time": 0.004876492834091186,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "api": {
+        "name": "apply_matrix",
+        "cuqnt_py_ver": "24.08.0",
+        "lib_ver": 1600,
+        "precision": "single",
+        "nwarmups": 3,
+        "nrepeats": 10,
+        "layout": "row",
+        "adjoint": false,
+        "location": "host",
+        "flush_cache": false,
+        "targets": [
+          0,
+          1
+        ],
+        "controls": [
+          2,
+          3
+        ]
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    }
+  }
+}

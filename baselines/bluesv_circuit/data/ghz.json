@@ -1,0 +1,86 @@
+{
+  "10": {
+    "d98a5818330f64f66980450eb3fd30e13fd91f6e5c0ef6628c744a127932897c": {
+      "transpile": 0.0005119190000186791,
+      "nops": 10,
+      "cpu_time": 0.002424829800020234,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 2.5,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2578.8,
+      "gpu_time": 0.0024304479837417604,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "frontend": {
+        "name": "cirq",
+        "version": "1.4.1"
+      },
+      "backend": {
+        "name": "cirq-bluesv",
+        "version": "0.0.2",
+        "ngpus": 1,
+        "ncputhreads": 1,
+        "nshots": 1024,
+        "nfused": 1,
+        "precision": "single",
+        "with_mpi": false
+      },
+      "glue_layer": {
+        "name": null,
+        "version": null
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    }
+  },
+  "20": {
+    "d98a5818330f64f66980450eb3fd30e13fd91f6e5c0ef6628c744a127932897c": {
+      "transpile": 0.001568889001646312,
+      "nops": 7,
+      "cpu_time": 0.002791767999588046,
+      "cpu_phy_mem": 232.15,
+      "cpu_used_mem": 4.55,
+      "cpu_phy_cores": 24,
+      "cpu_log_cores": 24,
+      "cpu_current_freq": 2631.01,
+      "gpu_time": 0.0027971743822097776,
+      "gpu_total_mem": 84.97,
+      "gpu_clock_freq": 1410.0,
+      "gpu_multiprocessor_num": 108,
+      "frontend": {
+        "name": "cirq",
+        "version": "1.4.1"
+      },
+      "backend": {
+        "name": "cirq-bluesv",
+        "version": "0.0.2",
+        "ngpus": 1,
+        "ncputhreads": 1,
+        "nshots": 1024,
+        "nfused": 1,
+        "precision": "single",
+        "with_mpi": false
+      },
+      "glue_layer": {
+        "name": null,
+        "version": null
+      },
+      "run_env": {
+        "hostname": "benchhost",
+        "cpu_name": "AMD EPYC 7V13 64-Core Processor",
+        "gpu_name": "NVIDIA A100 80GB PCIe",
+        "gpu_driver_ver": 12040,
+        "gpu_runtime_ver": 12090,
+        "nvml_driver_ver": "550.163.01"
+      }
+    }
+  }
+}

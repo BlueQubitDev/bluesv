@@ -1,0 +1,32 @@
+module /path/to/scratch/_native_avx2hb4.cpython-311-x86_64-linux-gnu.so
+label avx2hb4_c128 dtype complex128 has_avx512=True
+
+# n=28: state 4.00 GiB, allocated in 9.6 s
+ n thr gate                           median s     GB/s  GFLOP/s
+28  20 k1 t=0                           0.0587    146.4     73.2
+28  20 k1 t=14                          0.0593    144.9     72.4
+28  20 k1 t=27                          0.0562    152.8     76.4
+28  20 k2 t=(0,27)                      0.0589    145.9    145.9
+28  20 k2 t=(14,27)                     0.0601    143.0    143.0
+28  20 k2 t=(26,27)                     0.0555    154.9    154.9
+28  20 k4 t=(3,9,15,27)                 0.0996     86.3    345.1
+28  20 k4 t=(24..27)                    0.2384     36.0    144.1
+28  20 k1 t=27 c=14                     0.0382    112.4     56.2
+28  20 k2 t=(14,27) c=2                 0.0654     65.6     65.6
+28  20 run 8xk2 <15 (per rec)           0.0364     29.5    236.1   (whole run 0.2910 s; GB/s is the run's single pass)
+
+# n=30: state 16.00 GiB, allocated in 38.4 s
+ n thr gate                           median s     GB/s  GFLOP/s
+30  20 k1 t=0                           0.2419    142.0     71.0
+30  20 k1 t=15                          0.2408    142.7     71.3
+30  20 k1 t=29                          0.2275    151.0     75.5
+30  20 k2 t=(0,29)                      0.2422    141.9    141.9
+30  20 k2 t=(15,29)                     0.2472    139.0    139.0
+30  20 k2 t=(28,29)                     0.2158    159.2    159.2
+30  20 k4 t=(3,9,15,29)                 0.4037     85.1    340.4
+30  20 k4 t=(26..29)                    1.1398     30.1    120.6
+30  20 k1 t=29 c=15                     0.1119    153.5     76.7
+30  20 k2 t=(15,29) c=2                 0.2422     70.9     70.9
+30  20 run 8xk2 <15 (per rec)           0.1496     28.7    229.7   (whole run 1.1966 s; GB/s is the run's single pass)
+
+wrote /path/to/scratch/bench_avx2hb4_c128.json

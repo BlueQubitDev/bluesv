@@ -1,0 +1,111 @@
+# bluesv -- packaging.  The C++ extension bluesv.cpu._native is built by
+# CMake through scikit-build-core (see CMakeLists.txt); everything else is
+# pure Python.  Build/install with `pip install .` (or `pip install -e .`
+# for an editable install that rebuilds the extension on `pip install -e .`
+# again).  bluesv.cpu is that extension and nothing else: it carries an
+# AVX-512 and an AVX2+FMA instance of the same kernels and picks the AVX-512
+# one when the CPU has it; importing it on a CPU without AVX2 and FMA, or
+# without the built extension, raises ImportError
+# (docs/decisions/0004-remove-numba-cpu-kernels.md,
+# docs/decisions/0005-cpu-avx2-second-build.md).
+
+[build-system]
+requires = ["scikit-build-core>=0.11", "pybind11>=2.12"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "bluesv"
+dynamic = ["version"]
+description = "A from-scratch state-vector simulator: NumPy reference model, C++ CPU engine (AVX2+FMA required, AVX-512 instance preferred when present), and CuPy GPU library"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRDPARTY.md"]
+requires-python = ">=3.10"
+authors = [{ name = "BlueQubit, Inc., and contributors" }]
+keywords = ["quantum", "state-vector", "simulator", "avx512", "avx2", "cupy"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+# bluesv.ref needs only NumPy; the engines are opt-in extras below.
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+# bluesv.cpu is the built C++ extension (see CMakeLists.txt); it needs no
+# extra Python packages beyond NumPy.
+cpu = []
+# bluesv.gpu / bluesv.multigpu / bluesv.shim: CuPy on an NVIDIA GPU.
+gpu = ["cupy-cuda12x>=13"]
+# bluesv.cirqsim / bluesv.cpusim: replaying Cirq circuits.
+cirq = ["cirq-core>=1.3"]
+# The differential test suite: bluesv.gpu vs the real cuStateVec, and the
+# qsimcirq test-suite port.
+test = [
+    "pytest>=8",
+    "cirq-core>=1.3",
+    "sympy",
+    "qsimcirq",
+    "cuquantum-python-cu12>=24.8",
+]
+all = ["bluesv[cpu,gpu,cirq]"]
+
+[tool.scikit-build]
+minimum-version = "build-system.requires"
+cmake.version = ">=3.18"
+build-dir = "build/{wheel_tag}"
+wheel.packages = ["src/bluesv"]
+# Never strip the extension on install: it must keep its function symbol
+# table so src/bluesv/tools/check_isa_leak.py can attribute every AVX-512
+# instruction to the AVX-512 instance (ADR 0005 changelog).  Debug info is
+# dropped separately by src/bluesv/cpu/native/strip_debug.py after linking.
+install.strip = false
+# Runtime files only in the wheel: no tests, no C++ sources, no notebook or
+# bytecode litter.  (wheel.exclude also filters CMake's output, so the
+# extension itself must not be listed here.)
+wheel.exclude = [
+    "bluesv/tests/**",
+    "bluesv/cpu/native/**",
+    "**/__pycache__/**",
+    "**/.ipynb_checkpoints/**",
+]
+# The sdist carries what `pip install` needs and nothing else: a stray
+# _native*.so left in the tree by src/bluesv/cpu/native/build.sh must not ship
+# (CMake rebuilds it on install), and neither do the in-repo working notes,
+# ADRs (docs/), benchmark baselines and results, or the vendored
+# benchmark checkout.
+sdist.exclude = [
+    "src/bluesv/cpu/_native*.so",
+    "**/__pycache__/**",
+    "**/.ipynb_checkpoints/**",
+    ".pytest_cache/**",
+    ".claude/**",
+    "build/**",
+    "dist/**",
+    "docs/**",
+    "baselines/**",
+    "benchmarks/**",
+    "vendor/**",
+    "NOTES_*.md",
+]
+
+[tool.scikit-build.metadata.version]
+provider = "scikit_build_core.metadata.regex"
+input = "src/bluesv/__init__.py"
+
+[tool.scikit-build.cmake.define]
+# Set to OFF (e.g. `pip install . -C cmake.define.BLUESV_BUILD_NATIVE=OFF`)
+# for a pure-Python install (bluesv.ref only; bluesv.cpu then does not import).
+BLUESV_BUILD_NATIVE = "ON"
+
+[tool.pytest.ini_options]
+testpaths = ["src/bluesv/tests"]
+addopts = "-q"
